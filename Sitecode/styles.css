@@ -18,7 +18,10 @@ body {
 main {
     flex-grow: 1; /* Allows main to take up all available vertical space */
 }
-
+home{
+        position: relative;
+    }
+    
 /* Responsive adjustments for body padding */
 @media (max-width: 768px) {
     body {
